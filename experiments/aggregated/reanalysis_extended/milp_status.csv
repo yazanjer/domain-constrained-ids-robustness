@@ -1,0 +1,13 @@
+dataset,model,attack,n_seeds,optimal,crashed_recorded,crashed,crashed_display
+cic2017,rf,MILP,5,0.9480000000000001,0,,n/a
+cic2017,rf,MILP-mask,5,1.0,0,,n/a
+cic2017,xgb,MILP,5,1.0,0,,n/a
+cic2017,xgb,MILP-mask,5,1.0,0,,n/a
+ciciot,rf,MILP,5,0.0,5,0.20600000000000002,0.206
+ciciot,rf,MILP-mask,5,0.014000000000000002,5,0.0,0.0
+ciciot,xgb,MILP,5,0.0,5,0.0,0.0
+ciciot,xgb,MILP-mask,5,0.624,5,0.0,0.0
+unsw,rf,MILP,5,0.02,0,,n/a
+unsw,rf,MILP-mask,5,0.22600000000000003,0,,n/a
+unsw,xgb,MILP,5,0.572,0,,n/a
+unsw,xgb,MILP-mask,5,1.0,0,,n/a

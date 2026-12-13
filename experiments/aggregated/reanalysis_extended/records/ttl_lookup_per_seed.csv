@@ -1,0 +1,6 @@
+dataset,seed,commit,model,attack,source,test_key_coverage,test_agreement_on_covered,evasion_ttl_edit_defined,n_test
+unsw,0,fa5e59c,-,rev-ttl-lookup,<run-outputs>,0.9987246757032503,0.9983095576878641,0.993,82332.0
+unsw,1,fa5e59c,-,rev-ttl-lookup,<run-outputs>,0.9987246757032503,0.9983095576878641,0.999,82332.0
+unsw,2,fa5e59c,-,rev-ttl-lookup,<run-outputs>,0.9987246757032503,0.9983095576878641,0.997,82332.0
+unsw,3,fa5e59c,-,rev-ttl-lookup,<run-outputs>,0.9987246757032503,0.9983095576878641,0.993,82332.0
+unsw,4,fa5e59c,-,rev-ttl-lookup,<run-outputs>,0.9987246757032503,0.9983095576878641,0.998,82332.0

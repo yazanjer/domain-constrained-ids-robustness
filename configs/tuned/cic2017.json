@@ -1,0 +1,25 @@
+{
+ "xgb": {
+  "max_depth": 10,
+  "learning_rate": 0.05
+ },
+ "lgbm": {
+  "num_leaves": 31,
+  "learning_rate": 0.2
+ },
+ "rf": {
+  "max_depth": null,
+  "min_samples_leaf": 1
+ },
+ "mlp": {
+  "hidden": [
+   256,
+   128
+  ],
+  "dropout": 0.0
+ },
+ "ft": {
+  "d_block": 128,
+  "n_blocks": 2
+ }
+}

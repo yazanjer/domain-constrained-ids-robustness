@@ -1,0 +1,61 @@
+{
+ "commit": "eb3b2de (CIC-IDS2017/UNSW-NB15 experiment commit; schema and script identical to HEAD a197f84)",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_flows_per_seed": 400,
+ "extractor": "cicflowmeter 0.5.0, scapy 2.8.0",
+ "overall_within_1pct": {
+  "mean": 0.9606,
+  "sd": 0.0011
+ },
+ "overall_within_5pct": {
+  "mean": 0.9791,
+  "sd": 0.0006
+ },
+ "checker_pass": {
+  "mean": 1.0,
+  "sd": 0.0
+ },
+ "family_within_1pct": {
+  "IAT/duration": {
+   "mean": 0.9817,
+   "sd": 0.0011
+  },
+  "counts/flags/headers": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "lengths": {
+   "mean": 0.8985,
+   "sd": 0.0032
+  },
+  "rates": {
+   "mean": 1.0,
+   "sd": 0.0
+  }
+ },
+ "family_within_5pct": {
+  "IAT/duration": {
+   "mean": 0.9994,
+   "sd": 0.0004
+  },
+  "counts/flags/headers": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "lengths": {
+   "mean": 0.938,
+   "sd": 0.0014
+  },
+  "rates": {
+   "mean": 1.0,
+   "sd": 0.0
+  }
+ },
+ "note": "Seed 0 here gives 0.9599 within 1 %, against 0.9619 in the earlier run at e9326eb; the difference is not explained by code (identical) and is reported as run-to-run variation."
+}

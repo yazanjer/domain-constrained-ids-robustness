@@ -1,0 +1,26 @@
+{
+ "cic2017": {
+  "file": "cic2017.parquet",
+  "sha256": "00e0acc855c46e58650c0ac5ef7a3693ad08a1c2f4cda2c53680fcaea0ee8fcf",
+  "n_rows": 1832239,
+  "source": "https://intrusion-detection.distrinet-research.be/CNS2022/Datasets/CICIDS2017_improved.zip",
+  "source_sha256": "97fdb91d339e2d8cf5627f981b831e5e7e400b981c58181c451a38fd03c48883",
+  "source_last_modified": "2023-04-27",
+  "source_bytes": 343549013
+ },
+ "unsw": {
+  "file": "unsw.parquet",
+  "sha256": "83b11f413dd083e47a8ea26019f7d83403e4833299ca0119b301e7bb587905f8",
+  "n_rows": 257673,
+  "source": "huggingface.co/datasets/Mireu-Lab/UNSW-NB15 (train.csv = official testing set, test.csv = official training set)",
+  "source_revision": "3eb02c4a0a29866b7abcb5ef77c45cf4fcc8f6b0"
+ },
+ "ciciot": {
+  "file": "ciciot.parquet",
+  "sha256": "6dd2c1caaaad8998fc518d363889942e1d8b21b5841e3b1dc0ec810ec3bd8a37",
+  "n_rows": 580057,
+  "source": "huggingface.co/datasets/bencorn/CIC-IoT-2023 (per-capture CSV files; class = folder name, including the MERGED_CSV folder)",
+  "source_revision": "dac6afc7c1f6242202abf6059932e4c4d166e662"
+ },
+ "note": "sha256 of the cached parquet files depends on the pandas/pyarrow versions; source_sha256 / source_revision identify the releases."
+}

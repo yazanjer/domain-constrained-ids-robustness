@@ -1,0 +1,10 @@
+attack,eps,dataset,n_seeds,n_flows_total,mean_of_seed_means,stratified_perm_p,seeds_deep_worse,note,stratified_perm_p_holm
+RESA,0.2,cic2017,5,4960,0.006479870195335318,9.999000099990002e-05,3,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002
+RESA,0.2,ciciot,5,3304,0.18619643696470306,9.999000099990002e-05,5,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002
+RESA,0.2,unsw,5,4608,0.5069442363076397,9.999000099990002e-05,5,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002
+Grid-oracle,0.2,cic2017,5,4960,0.006177416660009496,9.999000099990002e-05,3,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002
+Grid-oracle,0.2,ciciot,5,3304,0.19414744254806166,9.999000099990002e-05,5,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002
+Grid-oracle,0.2,unsw,5,4608,0.5071936920130031,9.999000099990002e-05,5,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002
+Random-edit,0.2,cic2017,5,4960,0.0062776472335853055,9.999000099990002e-05,4,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002
+Random-edit,0.2,ciciot,5,3304,0.18924212421524084,9.999000099990002e-05,5,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002
+Random-edit,0.2,unsw,5,4608,0.5063552928666948,9.999000099990002e-05,5,conditional on trained detectors; flows common-detected by all five,0.0008999100089991002

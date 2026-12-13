@@ -1,0 +1,26 @@
+{
+ "n_flows": 400,
+ "ddof": 0,
+ "family_agreement": {
+  "IAT/duration": {
+   "within_1pct": 0.981,
+   "within_5pct": 0.999
+  },
+  "counts/flags/headers": {
+   "within_1pct": 1.0,
+   "within_5pct": 1.0
+  },
+  "lengths": {
+   "within_1pct": 0.9002,
+   "within_5pct": 0.9375
+  },
+  "rates": {
+   "within_1pct": 1.0,
+   "within_5pct": 1.0
+  }
+ },
+ "overall_within_1pct": 0.9608974358974359,
+ "overall_within_5pct": 0.9788461538461539,
+ "checker_pass_on_extracted_edits": 1.0,
+ "note": "Python CICFlowMeter 0.5 (frame-length semantics); synthetic SSH-like sessions; edits b<200, k<6, s<1000, d in [1,300] ms"
+}

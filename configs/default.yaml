@@ -1,0 +1,67 @@
+# Main experiment configuration (Gate 2 design, docs/DESIGN.md)
+models: [xgb, lgbm, rf, mlp, ft]
+train_cap: 200000
+test_cap: 200000
+tune_rows: 50000
+n_eval: 1000          # evasion-subset flows per dataset and seed (T2 attacks, PGD)
+n_eval_small: 300     # HopSkipJump, MoEvA2
+n_eval_milp: 100      # Kantchelian MILP
+eps_z: 0.5            # T0/T1 L_inf radius in the shared standardised space
+eps_oh: 0.2           # T2 traffic-overhead budget
+eps_sweep: [0.05, 0.1, 0.2, 0.5, 1.0, 2.0, 5.0]
+pgd_steps: 50
+hsj_iter: 10
+hsj_eval: 200
+milp_seconds: 30
+hsj_seconds: 120
+moeva_pop: 100
+moeva_gens: 50
+resa_queries: 500
+at_rounds: 2
+at_n_aug: 5000
+at_queries: 150
+n_jobs: -1
+use_tuned: true      # reuse the hyperparameters selected in the main runs (configs/tuned)
+revision:             # Extended evaluation: 
+  hsj_iter: 40
+  hsj_eval: 500
+  hsj_seconds: 300
+  hsj_pool: 500        # benign training flows used as HSJ starting points
+  eps_large: [0.5, 1.0, 2.0, 5.0]
+principal:            # extended evaluation
+  n_hsj: 100
+  hsj_iter: 40
+  hsj_eval: 500
+  hsj_seconds: 300
+  eps_grid: [0.2, 0.5, 1.0, 2.0, 5.0]
+defctl:               # extended evaluation
+  models: [xgb, lgbm, rf, mlp, ft]
+  eps: [0.2, 1.0]
+edit_groups:
+  cic2017: [[pad_bytes], [n_dummy, dummy_size], [n_dummy, dummy_gap_ms], [pad_bytes, n_dummy, dummy_size, dummy_gap_ms]]
+  synthetic: [[pad_bytes], [n_dummy, dummy_size], [n_dummy, dummy_gap_ms], [pad_bytes, n_dummy, dummy_size, dummy_gap_ms]]
+  unsw: [[ttl_choice], [n_dummy, dummy_size], [n_dummy, dummy_gap_ms], [n_dummy, dummy_size, dummy_gap_ms, ttl_choice]]
+  ciciot: [[pad_bytes], [delay_ms], [ttl_shift], [pad_bytes, delay_ms, ttl_shift]]
+smoke:
+  train_cap: 3000
+  test_cap: 3000
+  tune_rows: 1500
+  n_eval: 60
+  n_eval_small: 8
+  n_eval_milp: 5
+  pgd_steps: 5
+  hsj_iter: 2
+  hsj_eval: 30
+  milp_seconds: 5
+  moeva_pop: 12
+  moeva_gens: 3
+  resa_queries: 60
+  at_rounds: 1
+  at_n_aug: 100
+  at_queries: 30
+  eps_sweep: [0.1, 0.5]
+  n_jobs: 2
+  hsj_seconds: 20
+  revision: {hsj_iter: 2, hsj_eval: 30, hsj_seconds: 20, eps_large: [1.0]}
+  principal: {n_hsj: 6, hsj_iter: 2, hsj_eval: 30, hsj_seconds: 20, eps_grid: [0.2, 1.0]}
+  defctl: {models: [xgb, rf, mlp], eps: [0.2]}

@@ -1,0 +1,22 @@
+{
+ "n_array_files": 3795,
+ "roots": [
+  "<run-outputs>",
+  "<run-outputs>",
+  "<run-outputs>",
+  "<run-outputs>",
+  "<run-outputs>",
+  "<run-outputs>"
+ ],
+ "runs_with_legacy_RD_above_clean": 63,
+ "delta_negative_cells": [
+  {
+   "dataset": "unsw",
+   "model": "ft",
+   "delta_mean": -0.255
+  }
+ ],
+ "common_subset_flows_verified": true,
+ "revision_subset_flows_verified": true,
+ "revision_subset_rows": 855
+}

@@ -1,0 +1,25 @@
+{
+ "n_array_files": 2910,
+ "roots": [
+  "<run-outputs>"
+ ],
+ "runs_with_legacy_RD_above_clean": 59,
+ "delta_negative_cells": [
+  {
+   "dataset": "ciciot",
+   "model": "lgbm",
+   "delta_mean": -0.202
+  },
+  {
+   "dataset": "ciciot",
+   "model": "rf",
+   "delta_mean": -0.17
+  },
+  {
+   "dataset": "unsw",
+   "model": "ft",
+   "delta_mean": -0.364
+  }
+ ],
+ "common_subset_flows_verified": true
+}

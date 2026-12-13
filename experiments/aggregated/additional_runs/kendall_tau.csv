@@ -1,0 +1,4 @@
+dataset,kendall_tau,p_value,n_detectors,rank_T0,rank_T2
+cic2017,-0.39999999999999997,0.48333333333333334,5,"mlp,xgb,rf,lgbm,ft","ft,rf,xgb,mlp,lgbm"
+ciciot,0.7999999999999999,0.08333333333333333,5,"mlp,ft,xgb,lgbm,rf","mlp,ft,lgbm,xgb,rf"
+unsw,-0.19999999999999998,0.8166666666666667,5,"mlp,xgb,lgbm,rf,ft","mlp,ft,rf,lgbm,xgb"

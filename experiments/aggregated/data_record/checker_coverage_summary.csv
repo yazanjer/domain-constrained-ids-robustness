@@ -1,0 +1,16 @@
+dataset,family,rules,enabled,min_pass_train,min_applicable_eval,mean_applicable_eval
+cic2017,F1_bytes,8,1.0,1.0,1.0,1.0
+cic2017,F2_packets,5,1.0,1.0,1.0,1.0
+cic2017,F3_duration,10,1.0,1.0,1.0,1.0
+cic2017,F4_protocol,3,1.0,1.0,1.0,1.0
+cic2017,F5_direction,1,1.0,1.0,1.0,1.0
+unsw,F1_bytes,2,1.0,1.0,1.0,1.0
+unsw,F2_packets,1,1.0,1.0,1.0,1.0
+unsw,F3_duration,4,1.0,0.9924131323204474,0.945,0.9774499999999999
+unsw,F4_protocol,4,1.0,1.0,0.995,0.9993000000000001
+unsw,F5_direction,1,1.0,1.0,1.0,1.0
+ciciot,F1_bytes,5,1.0,1.0,1.0,1.0
+ciciot,F2_packets,1,1.0,1.0,1.0,1.0
+ciciot,F3_duration,2,1.0,1.0,1.0,1.0
+ciciot,F4_protocol,2,1.0,1.0,1.0,1.0
+ciciot,F5_direction,1,1.0,1.0,1.0,1.0

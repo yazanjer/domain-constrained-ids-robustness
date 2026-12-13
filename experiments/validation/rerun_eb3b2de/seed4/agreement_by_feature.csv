@@ -1,0 +1,40 @@
+feature,family,within_1pct,within_5pct,median_rel_err
+Flow Duration,IAT/duration,1.0,1.0,2.4819613546139893e-07
+Total Fwd Packet,counts/flags/headers,1.0,1.0,0.0
+Total Bwd packets,counts/flags/headers,1.0,1.0,0.0
+Total Length of Fwd Packet,lengths,1.0,1.0,0.0
+Total Length of Bwd Packet,lengths,1.0,1.0,0.0
+Fwd Packet Length Max,lengths,1.0,1.0,0.0
+Fwd Packet Length Min,lengths,1.0,1.0,0.0
+Fwd Packet Length Mean,lengths,1.0,1.0,0.0
+Fwd Packet Length Std,lengths,0.4225,0.69,0.011150496563679016
+Bwd Packet Length Max,lengths,1.0,1.0,0.0
+Bwd Packet Length Mean,lengths,1.0,1.0,0.0
+Flow Bytes/s,rates,1.0,1.0,2.4819619704111295e-07
+Flow Packets/s,rates,1.0,1.0,2.4819619710130994e-07
+Fwd Packets/s,rates,1.0,1.0,2.4819619688955154e-07
+Bwd Packets/s,rates,1.0,1.0,2.4819619703973377e-07
+Flow IAT Mean,IAT/duration,1.0,1.0,2.481961346437267e-07
+Flow IAT Std,IAT/duration,1.0,1.0,2.2447994583923164e-07
+Flow IAT Max,IAT/duration,1.0,1.0,0.0
+Flow IAT Min,IAT/duration,1.0,1.0,0.0
+Fwd IAT Total,IAT/duration,1.0,1.0,2.4819613546139893e-07
+Fwd IAT Mean,IAT/duration,1.0,1.0,2.4819613518943285e-07
+Fwd IAT Std,IAT/duration,0.905,0.9975,0.0016625190479395524
+Fwd IAT Max,IAT/duration,0.8675,0.99,0.0
+Fwd IAT Min,IAT/duration,1.0,1.0,0.0
+Bwd IAT Total,IAT/duration,1.0,1.0,0.0
+Bwd IAT Mean,IAT/duration,1.0,1.0,0.0
+Fwd PSH Flags,counts/flags/headers,1.0,1.0,0.0
+PSH Flag Count,counts/flags/headers,1.0,1.0,0.0
+ACK Flag Count,counts/flags/headers,1.0,1.0,0.0
+Fwd Header Length,counts/flags/headers,1.0,1.0,0.0
+Bwd Header Length,counts/flags/headers,1.0,1.0,0.0
+Packet Length Max,lengths,1.0,1.0,0.0
+Packet Length Mean,lengths,1.0,1.0,0.0
+Packet Length Std,lengths,0.28,0.4975,0.0586865755030723
+Average Packet Size,lengths,1.0,1.0,0.0
+Fwd Act Data Pkts,counts/flags/headers,1.0,1.0,0.0
+Down/Up Ratio,counts/flags/headers,1.0,1.0,0.0
+Subflow Fwd Packets,counts/flags/headers,1.0,1.0,0.0
+Subflow Fwd Bytes,lengths,1.0,1.0,0.0

@@ -1,0 +1,76 @@
+split,seed,model,cls,n_test,recall_tau05
+cic2017-chrono,0,xgb,DDoS,34221,0.9994155635428538
+cic2017-chrono,0,xgb,Heartbleed,11,0.0
+cic2017-chrono,0,lgbm,DDoS,34221,0.9994447853657111
+cic2017-chrono,0,lgbm,Heartbleed,11,0.0
+cic2017-chrono,0,rf,DDoS,34221,0.9990649016685661
+cic2017-chrono,0,rf,Heartbleed,11,0.0
+cic2017-chrono,0,mlp,DDoS,34221,0.9995908944799977
+cic2017-chrono,0,mlp,Heartbleed,11,0.0
+cic2017-chrono,0,ft,DDoS,34221,0.9998538908857134
+cic2017-chrono,0,ft,Heartbleed,11,0.0
+cic2017-chrono,1,xgb,DDoS,34221,0.9992694544285673
+cic2017-chrono,1,xgb,Heartbleed,11,0.7272727272727273
+cic2017-chrono,1,lgbm,DDoS,34221,0.9993863417199965
+cic2017-chrono,1,lgbm,Heartbleed,11,0.0
+cic2017-chrono,1,rf,DDoS,34221,0.9987434616171357
+cic2017-chrono,1,rf,Heartbleed,11,0.0
+cic2017-chrono,1,mlp,DDoS,34221,0.9993571198971392
+cic2017-chrono,1,mlp,Heartbleed,11,0.0
+cic2017-chrono,1,ft,DDoS,34221,0.9999707781771426
+cic2017-chrono,1,ft,Heartbleed,11,0.0
+cic2017-chrono,2,xgb,DDoS,34221,0.9993571198971392
+cic2017-chrono,2,xgb,Heartbleed,11,0.6363636363636364
+cic2017-chrono,2,lgbm,DDoS,34221,0.999532450834283
+cic2017-chrono,2,lgbm,Heartbleed,11,0.0
+cic2017-chrono,2,rf,DDoS,34221,0.9992110107828527
+cic2017-chrono,2,rf,Heartbleed,11,0.0
+cic2017-chrono,2,mlp,DDoS,34221,0.9924315478799568
+cic2017-chrono,2,mlp,Heartbleed,11,0.0
+cic2017-chrono,2,ft,DDoS,34221,0.9997077817714269
+cic2017-chrono,2,ft,Heartbleed,11,0.09090909090909091
+cic2017-chrono,3,xgb,DDoS,34221,0.9985973525028491
+cic2017-chrono,3,xgb,Heartbleed,11,0.0
+cic2017-chrono,3,lgbm,DDoS,34221,0.9986850179714211
+cic2017-chrono,3,lgbm,Heartbleed,11,0.0
+cic2017-chrono,3,rf,DDoS,34221,0.9990064580228515
+cic2017-chrono,3,rf,Heartbleed,11,0.0
+cic2017-chrono,3,mlp,DDoS,34221,0.9929867625142457
+cic2017-chrono,3,mlp,Heartbleed,11,0.0
+cic2017-chrono,3,ft,DDoS,34221,0.9997370035942842
+cic2017-chrono,3,ft,Heartbleed,11,0.0
+cic2017-chrono,4,xgb,DDoS,34221,0.9989772361999941
+cic2017-chrono,4,xgb,Heartbleed,11,0.0
+cic2017-chrono,4,lgbm,DDoS,34221,0.9981882469828468
+cic2017-chrono,4,lgbm,Heartbleed,11,0.0
+cic2017-chrono,4,rf,DDoS,34221,0.9988019052628503
+cic2017-chrono,4,rf,Heartbleed,11,0.0
+cic2017-chrono,4,mlp,DDoS,34221,0.9710411735484059
+cic2017-chrono,4,mlp,Heartbleed,11,0.0
+cic2017-chrono,4,ft,DDoS,34221,0.9997954472399988
+cic2017-chrono,4,ft,Heartbleed,11,0.0
+cic2017-group,0,xgb,Web Attack - SQL Injection,1,0.0
+cic2017-group,0,lgbm,Web Attack - SQL Injection,1,0.0
+cic2017-group,0,rf,Web Attack - SQL Injection,1,0.0
+cic2017-group,0,mlp,Web Attack - SQL Injection,1,0.0
+cic2017-group,0,ft,Web Attack - SQL Injection,1,0.0
+cic2017-group,1,xgb,Web Attack - SQL Injection,1,0.0
+cic2017-group,1,lgbm,Web Attack - SQL Injection,1,0.0
+cic2017-group,1,rf,Web Attack - SQL Injection,1,0.0
+cic2017-group,1,mlp,Web Attack - SQL Injection,1,0.0
+cic2017-group,1,ft,Web Attack - SQL Injection,1,0.0
+cic2017-group,2,xgb,Web Attack - SQL Injection,1,0.0
+cic2017-group,2,lgbm,Web Attack - SQL Injection,1,0.0
+cic2017-group,2,rf,Web Attack - SQL Injection,1,0.0
+cic2017-group,2,mlp,Web Attack - SQL Injection,1,0.0
+cic2017-group,2,ft,Web Attack - SQL Injection,1,0.0
+cic2017-group,3,xgb,Web Attack - SQL Injection,1,0.0
+cic2017-group,3,lgbm,Web Attack - SQL Injection,1,0.0
+cic2017-group,3,rf,Web Attack - SQL Injection,1,0.0
+cic2017-group,3,mlp,Web Attack - SQL Injection,1,0.0
+cic2017-group,3,ft,Web Attack - SQL Injection,1,0.0
+cic2017-group,4,xgb,Web Attack - SQL Injection,1,0.0
+cic2017-group,4,lgbm,Web Attack - SQL Injection,1,0.0
+cic2017-group,4,rf,Web Attack - SQL Injection,1,0.0
+cic2017-group,4,mlp,Web Attack - SQL Injection,1,0.0
+cic2017-group,4,ft,Web Attack - SQL Injection,1,1.0
